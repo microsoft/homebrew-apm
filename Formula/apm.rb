@@ -1,21 +1,21 @@
 class Apm < Formula
   desc "Agent Package Manager (APM): The NPM for AI-Native Development"
   homepage "https://github.com/microsoft/apm"
-  version "0.39.3"
+  version "0.39.4"
   license "Apache-2.0"
 
   if Hardware::CPU.arm? && OS.mac?
     url "https://github.com/microsoft/apm/releases/download/v#{version}/apm-darwin-arm64.tar.gz"
-    sha256 "0fd024c232239eff8ec075cd77eca3e7b3de2404e0fa6ee4ba5a74b3194e62b7"
+    sha256 "32a2350052331b55f1c12f8dc9c847550c7e54922a3fbfc0e77536b5e4ddb357"
   elsif Hardware::CPU.intel? && OS.mac?
     url "https://github.com/microsoft/apm/releases/download/v#{version}/apm-darwin-x86_64.tar.gz"
-    sha256 "05e2fca98269683ec40029018aa745c1378203145a757d5ec1bf584f9be0f42e"
+    sha256 "9eb0aaeba050aefb101be49540504006dbd8501e59de6e19c4280c7183b6b3e1"
   elsif Hardware::CPU.arm? && OS.linux?
     url "https://github.com/microsoft/apm/releases/download/v#{version}/apm-linux-arm64.tar.gz"
-    sha256 "82a2846deb1dfde8f1216508caec08bdf065ca4aa68ff8f75a07fd884f11d658"
+    sha256 "16e388d8c9da852e8f0f896009e784f6775bd6eaf709ce54e510f6d10725ab9b"
   elsif Hardware::CPU.intel? && OS.linux?
     url "https://github.com/microsoft/apm/releases/download/v#{version}/apm-linux-x86_64.tar.gz"
-    sha256 "845442edf6139b8a6776373d1d8caf269be474272b84bc88cacc04e54553a478"
+    sha256 "ecc3662ded71e3edf4ce667433139fded71f00c1a6a29f57e074001d8b3f4948"
   end
 
   def install
